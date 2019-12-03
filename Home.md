@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=""/>
+  <img src="https://github.com/pratiqueobi/pratiqueobiweb/blob/master/staticfiles/images/Pratiqueobi-logo.png" width="900"/>
 </p>
 
 # O que é o Pratique OBI?
