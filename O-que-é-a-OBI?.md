@@ -2,7 +2,7 @@ A [Olimpíada Brasileira de Informática](https://olimpiada.ic.unicamp.br/) é u
 Tem por um dos objetivos despertar nos alunos o interesse por Ciência da Computação.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/"/>
+  <img src="https://github.com/pratiqueobi/pratiqueobiweb/blob/master/staticfiles/images/obi-logo.png" width="100"/>
 </p>
 
 ---
